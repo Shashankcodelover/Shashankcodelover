@@ -2,17 +2,17 @@
 <h3 align="center">Computer Science Undergrad · Open-Source Contributor · Distributed Systems & Multi-Agent AI</h3>
 
 - 🎓 B.E. Computer Science & Engineering, JSS Science and Technology University (SJCE), Mysuru (2024–2028) · CGPA: **8.55 / 10**
-- 🌍 Active open-source contributor across Python, TypeScript, and JavaScript ecosystems (`microsoft/apm`, `sympy/sympy`, `aio-libs/aiohttp`, `sphinx-doc/sphinx`, `micromark/micromark`, `nodejs/undici`, `markdown-it/markdown-it`, `pinojs/pino`, `moment/luxon`, `iamkun/dayjs`, `node-fetch/node-fetch`, `jaredhanson/passport`, `ekzhu/datasketch`, `Farama-Foundation/Gymnasium`)
+- 🌍 Active open-source contributor across Python, TypeScript, and JavaScript ecosystems (`microsoft/apm`, `pinojs/pino`, `ekzhu/datasketch`, `nodejs/undici`, `markedjs/marked`, `micromark/micromark`, `wxt-dev/wxt`)
 - 🏆 Coordinator, HACK-OLYMPIC 2026 (24-hour national hackathon, JSS STU)
 - 📫 shashank.j8426@gmail.com · [shashankj.tech](https://www.shashankj.tech/) · [LinkedIn](https://www.linkedin.com/in/shashank-j-code-lover)
 
-### Featured Projects
-1. **[FLARE](https://github.com/Shashankcodelover/FLARE)** ([live](https://flare.shashankj.tech)) — Decentralized disaster response geofencing using State-Vector CRDTs, IndexedDB/SQLite, Haversine geodesic matrix routing, and React 19
-2. **[RegulAIte](https://github.com/Shashankcodelover/RegulAIte)** ([live](https://regulaite.shashankj.tech)) — Multi-agent regulatory compliance engine with LangGraph orchestration, async LLM tool calling, and deterministic validation
-3. **[NetPulse](https://github.com/Shashankcodelover/NetPulse)** ([live](https://netpulse.shashankj.tech)) — High-throughput personal CRM and priority follow-up engine built with Next.js and TypeScript
-4. **[LifeStream-V3](https://github.com/Shashankcodelover/LifeStream-V3)** ([live](https://lifestream-v3.shashankj.tech)) — Real-time geospatial blood logistics dispatch network with donor matching and Leaflet integration
-5. **[Phoenix](https://github.com/Shashankcodelover/Phoenix)** — Hackathon simulator engine with AI teammate personas and collaborative project workflows
-6. **[Placement-Clash-Resolver](https://github.com/Shashankcodelover/Placement-Clash-Resolver)** — Schedule conflict detection and resolution tool for campus placement drives
+### Featured Open-Source Projects
+1. **[flagrewind](https://github.com/Shashankcodelover/flagrewind)** (`Apache-2.0`) — Python CLI & library (`v0.1.0`) with unit tests, CI, and PyPI Trusted Publishing workflow
+2. **[@shashankcodelover/geo-crdt](https://github.com/Shashankcodelover/geo-crdt)** (`MIT`) — Zero-dependency TypeScript CRDT update transport and geodesic geofencing library extracted from FLARE
+3. **[RegulAIte](https://github.com/Shashankcodelover/RegulAIte)** (`MIT`, [live](https://regulaite.shashankj.tech)) — Multi-agent regulatory compliance engine with LangGraph orchestration and deterministic validation
+4. **[AURA-customer-support](https://github.com/Shashankcodelover/AURA-customer-support)** (`MIT`) — Next.js & TypeScript customer support platform with CI and automated test suite
+5. **[FLARE](https://github.com/Shashankcodelover/FLARE)** ([live](https://flare.shashankj.tech)) — Decentralized disaster response geofencing using State-Vector CRDTs, IndexedDB/SQLite, and React 19
+6. **[LifeStream-V3](https://github.com/Shashankcodelover/LifeStream-V3)** ([live](https://lifestream-v3.shashankj.tech)) — Real-time geospatial blood logistics dispatch network with donor matching and Leaflet integration
 
 ### Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -24,7 +24,6 @@
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### Recent Open-Source Contributions
-- **Python:** `microsoft/apm` (`#7170`, `#7171`, `#7172`), `sympy/sympy` (`#31867`, `#31876`), `aio-libs/aiohttp` (`#14840`, `#14862`), `sphinx-doc/sphinx` (`#14979`), `ekzhu/datasketch` (`#392`), `Farama-Foundation/Gymnasium` (`#1933`)
-- **JavaScript / TypeScript:** `micromark/micromark` (`#282`), `nodejs/undici` (`#6415`), `markdown-it/markdown-it` (`#1247`), `pinojs/pino` (`#2589`), `moment/luxon` (`#1883`), `iamkun/dayjs` (`#3426`), `node-fetch/node-fetch` (`#1932`), `jaredhanson/passport` (`#1068`)
-- **Earlier Merged Contributions:** `ULLAS-7/TECHPULSE-#1`, `ULLAS-7/CrimsonSentinel-AI-Interview-Agent#1`, `rohithggn/NyayaNode#1`, `LinuxCampusClubSJCE/Commit31-OSS3#14`, `LinuxCampusClubSJCE/Commit31-OSS1#17`
+### Open-Source Contributions
+- **Verified Merged External PRs:** `microsoft/apm#7172`, `pinojs/pino#2589`, `ULLAS-7/CrimsonSentinel-AI-Interview-Agent#1`, `rohithggn/NyayaNode#1`, `LinuxCampusClubSJCE/Commit31-OSS3#14`, `LinuxCampusClubSJCE/Commit31-OSS1#17`
+- **Active Open PRs (In Review):** `ekzhu/datasketch#392` (approved), `nodejs/undici#6415`, `markedjs/marked#4478`, `micromark/micromark#282`, `wxt-dev/wxt#2875`, `mirabase/mirabase#332`, `mindersec/minder#7640`, `sqlrooms/sqlrooms#1099`, `AltanS/collie#955`, `rashidazarang/chatgpt-chat-exporter#64`
