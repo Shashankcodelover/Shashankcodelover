@@ -34,7 +34,7 @@
 | `pinojs/pino` | [#2589](https://github.com/pinojs/pino/pull/2589) | Fell back to `prepareStackTrace` in caller detection when `getCallSites` yields no `scriptName`. |
 | `microsoft/apm` | [#7172](https://github.com/microsoft/apm/pull/7172) | Resolved context links by path part without fragments or query strings during compilation. |
 
-<sub>Also merged: <code>rohithggn/NyayaNode#1</code> (team project), <code>LinuxCampusClubSJCE/Commit31-OSS1#17</code> and <code>Commit31-OSS3#14</code> (college Linux club).</sub>
+<sub>Also merged: <code>ULLAS-7/CrimsonSentinel-AI-Interview-Agent#1</code> and <code>rohithggn/NyayaNode#1</code> (team projects), <code>LinuxCampusClubSJCE/Commit31-OSS1#17</code> and <code>Commit31-OSS3#14</code> (college Linux club).</sub>
 
 ---
 
