@@ -28,6 +28,7 @@
 
 | Repository | PR | Summary |
 | :--- | :--- | :--- |
+| `mindersec/minder` | [#7640](https://github.com/mindersec/minder/pull/7640) | Validate and apply schema defaults for `nil` `ruleDef`/`ruleParams` in both `Eval` and `RuleFromDB`, with null-JSON and table-driven tests. |
 | `psd-tools/psd-tools` | [#1346](https://github.com/psd-tools/psd-tools/pull/1346) | Read Photoshop's `Algn` flag (defaulting to `True` when absent) for `PatternOverlay.linked` while preserving `Lnkd` for `Stroke`, with regression tests & changelog. |
 | `mirabase/mirabase` | [#332](https://github.com/mirabase/mirabase/pull/332) | Excluded `prev.Head` when bundling detached `HEAD` saves in the CLI. |
 | `pinojs/pino` | [#2589](https://github.com/pinojs/pino/pull/2589) | Fell back to `prepareStackTrace` in caller detection when `getCallSites` yields no `scriptName`. |
@@ -40,7 +41,7 @@
 ### Active Open PRs (In Review — Not Yet Merged)
 
 - **Approved & awaiting merge:** [`markedjs/marked#4478`](https://github.com/markedjs/marked/pull/4478) (approved by `@UziTech` — GFM escaped email autolink domains), [`ekzhu/datasketch#392`](https://github.com/ekzhu/datasketch/pull/392) (approved by `@dipeshbabu` — CI auto-labeling without `pull_request_target`)
-- **In active review:** [`iamkun/dayjs#3426`](https://github.com/iamkun/dayjs/pull/3426), [`microsoft/apm#7485`](https://github.com/microsoft/apm/pull/7485), [`mindersec/minder#7640`](https://github.com/mindersec/minder/pull/7640), [`sqlrooms/sqlrooms#1099`](https://github.com/sqlrooms/sqlrooms/pull/1099), [`sympy/sympy#31867`](https://github.com/sympy/sympy/pull/31867), [`sympy/sympy#31876`](https://github.com/sympy/sympy/pull/31876), [`aio-libs/aiohttp#14862`](https://github.com/aio-libs/aiohttp/pull/14862), [`aio-libs/aiohttp#14840`](https://github.com/aio-libs/aiohttp/pull/14840)
+- **In active review:** [`iamkun/dayjs#3426`](https://github.com/iamkun/dayjs/pull/3426), [`microsoft/apm#7485`](https://github.com/microsoft/apm/pull/7485), [`sqlrooms/sqlrooms#1099`](https://github.com/sqlrooms/sqlrooms/pull/1099), [`sympy/sympy#31867`](https://github.com/sympy/sympy/pull/31867), [`sympy/sympy#31876`](https://github.com/sympy/sympy/pull/31876), [`aio-libs/aiohttp#14862`](https://github.com/aio-libs/aiohttp/pull/14862), [`aio-libs/aiohttp#14840`](https://github.com/aio-libs/aiohttp/pull/14840)
 
 ---
 
