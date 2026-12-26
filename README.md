@@ -28,6 +28,7 @@
 
 | Repository | PR | Summary |
 | :--- | :--- | :--- |
+| `markedjs/marked` | [#4478](https://github.com/markedjs/marked/pull/4478) | Support backslash-escaped characters in GFM email autolink domains while preserving `raw` escapes and keeping bundle overhead minimal. |
 | `mindersec/minder` | [#7640](https://github.com/mindersec/minder/pull/7640) | Validate and apply schema defaults for `nil` `ruleDef`/`ruleParams` in both `Eval` and `RuleFromDB`, with null-JSON and table-driven tests. |
 | `psd-tools/psd-tools` | [#1346](https://github.com/psd-tools/psd-tools/pull/1346) | Read Photoshop's `Algn` flag (defaulting to `True` when absent) for `PatternOverlay.linked` while preserving `Lnkd` for `Stroke`, with regression tests & changelog. |
 | `mirabase/mirabase` | [#332](https://github.com/mirabase/mirabase/pull/332) | Excluded `prev.Head` when bundling detached `HEAD` saves in the CLI. |
@@ -40,7 +41,7 @@
 
 ### In Review (Not Yet Merged)
 
-- **Approved & awaiting merge:** [`markedjs/marked#4478`](https://github.com/markedjs/marked/pull/4478) (approved by `@UziTech` — GFM escaped email autolink domains), [`ekzhu/datasketch#392`](https://github.com/ekzhu/datasketch/pull/392) (approved by `@dipeshbabu` — CI auto-labeling without `pull_request_target`)
+- **Approved & awaiting merge:** [`ekzhu/datasketch#392`](https://github.com/ekzhu/datasketch/pull/392) (approved by `@dipeshbabu` — CI auto-labeling without `pull_request_target`)
 - **In active review:** [`microsoft/apm#7485`](https://github.com/microsoft/apm/pull/7485), [`iamkun/dayjs#3426`](https://github.com/iamkun/dayjs/pull/3426)
 
 ---
