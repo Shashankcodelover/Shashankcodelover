@@ -28,6 +28,7 @@
 
 | Repository | PR | Summary |
 | :--- | :--- | :--- |
+| `sqlrooms/sqlrooms` | [#1099](https://github.com/sqlrooms/sqlrooms/pull/1099) | Support WKB `GeometryCollection` in `getGeoJsonBinaryData` for deck.gl layers, with regression tests. |
 | `markedjs/marked` | [#4478](https://github.com/markedjs/marked/pull/4478) | Support backslash-escaped characters in GFM email autolink domains while preserving `raw` escapes and keeping bundle overhead minimal. |
 | `mindersec/minder` | [#7640](https://github.com/mindersec/minder/pull/7640) | Validate and apply schema defaults for `nil` `ruleDef`/`ruleParams` in both `Eval` and `RuleFromDB`, with null-JSON and table-driven tests. |
 | `psd-tools/psd-tools` | [#1346](https://github.com/psd-tools/psd-tools/pull/1346) | Read Photoshop's `Algn` flag (defaulting to `True` when absent) for `PatternOverlay.linked` while preserving `Lnkd` for `Stroke`, with regression tests & changelog. |
