@@ -28,6 +28,7 @@
 
 | Repository | PR | Summary |
 | :--- | :--- | :--- |
+| `chunkhound/chunkhound` | [#842](https://github.com/chunkhound/chunkhound/pull/842) | Populate UTF-8 byte offsets for plain-text paragraph chunks in parsers. |
 | `sqlrooms/sqlrooms` | [#1099](https://github.com/sqlrooms/sqlrooms/pull/1099) | Support WKB `GeometryCollection` in `getGeoJsonBinaryData` for deck.gl layers, with regression tests. |
 | `markedjs/marked` | [#4478](https://github.com/markedjs/marked/pull/4478) | Support backslash-escaped characters in GFM email autolink domains while preserving `raw` escapes and keeping bundle overhead minimal. |
 | `mindersec/minder` | [#7640](https://github.com/mindersec/minder/pull/7640) | Validate and apply schema defaults for `nil` `ruleDef`/`ruleParams` in both `Eval` and `RuleFromDB`, with null-JSON and table-driven tests. |
